@@ -12,6 +12,13 @@ The entry game file. Manage controls, display, load and save, init globalvar,
 ## src/city.cpp ##
 The main file of the game. It's much of the logic of the game.
 
+## src/layer ##
+A layer's interface.
+
+## src/buildinglayer ##
+The layer that store the buildings.
+It have a lot of useful methods for manage buildings.
+
 ## Graphics elements ##
 
 ### src/guibar ###
@@ -31,3 +38,15 @@ A gui father class that define gui elements common function.
 
 ### src/guiwindow ###
 A window.
+
+## Other files ##
+
+### src/enum.h ###
+Define all the enums.
+
+# Important variables #
+## City class ## 
+### _eCurrentLayer ###
+The current layer (buildings, water, gas, subway)
+### _apLayer ###
+Store all the layers.
