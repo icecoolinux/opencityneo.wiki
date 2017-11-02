@@ -1,28 +1,33 @@
 # Description files #
-## globalvar ##
+
+## config/opencity.xml ##
+Set useful parameters of the game.
+
+## src/globalvar ##
 Store all the game's variables
 
-## main.cpp ##
+## src/main.cpp ##
 The entry game file. Manage controls, display, load and save, init globalvar, 
 
-## city.cpp ##
+## src/city.cpp ##
 The main file of the game. It's much of the logic of the game.
 
 ## Graphics elements ##
 
-### guibar ###
+### src/guibar ###
 The main buttom bar.
 
-### guibutton ###
+### src/guibutton ###
 Button.
 
-### guicontainer ###
+### src/guicontainer ###
 A container where it store other gui elements, keep a hierarchic gui organization.
 
-### guilabel ###
+### src/guilabel ###
 Show text.
 
-### guimain ###
+### src/guimain ###
+A gui father class that define gui elements common function.
 
-### guiwindow ###
+### src/guiwindow ###
 A window.
