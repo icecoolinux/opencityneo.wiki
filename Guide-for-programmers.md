@@ -1,22 +1,28 @@
-
-# globalvar #
+# Description files #
+## globalvar ##
 Store all the game's variables
 
-# main.cpp #
+## main.cpp ##
 The entry game file. Manage controls, display, load and save, init globalvar, 
 
-# city.cpp #
+## city.cpp ##
 The main file of the game. It's much of the logic of the game.
 
-# Graphics elements # 
-## guibar## 
+## Graphics elements ##
+
+### guibar ###
 The main buttom bar.
-## guibutton ##
+
+### guibutton ###
 Button.
-## guicontainer ##
+
+### guicontainer ###
 A container where it store other gui elements, keep a hierarchic gui organization.
-## guilabel ##
+
+### guilabel ###
 Show text.
-## guimain ##
-## guiwindow ##
+
+### guimain ###
+
+### guiwindow ###
 A window.
