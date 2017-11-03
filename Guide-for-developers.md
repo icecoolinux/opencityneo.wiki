@@ -19,6 +19,13 @@ A layer's interface.
 The layer that store the buildings.
 It have a lot of useful methods for manage buildings.
 
+## src/structure/* ##
+All the structure of the game.
+Buildings, hospital, trees, police station.
+
+## src/renderer ##
+Draw graphic elements in screen.
+
 ## Graphics elements ##
 
 ### src/guibar ###
@@ -44,9 +51,15 @@ A window.
 ### src/enum.h ###
 Define all the enums.
 
-# Important variables #
+# Importants methods and variables #
+
 ## City class ## 
+
 ### _eCurrentLayer ###
 The current layer (buildings, water, gas, subway)
+
 ### _apLayer ###
 Store all the layers.
+
+### Display() ###
+Display all the game.
