@@ -1,3 +1,11 @@
+# Code format #
+Indent with tab.
+Allman style indent.
+
+Variable' names: _['p' if it's a pointer](type)(variable name)
+Types: bool (b), int (i), GUIContainer (ctr), GUIButton (btn).
+Example: bool *_pbActive;
+
 # Description files #
 
 ## config/opencity.xml ##
