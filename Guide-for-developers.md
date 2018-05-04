@@ -1,11 +1,9 @@
 # Code format #
-Indent with tab.
+Indent with tab.<br>
 Allman style indent.
 
-Variables names: _['p' if it's a pointer](type)(variable name)
-
-Types: bool (b), int (i), GUIContainer (ctr), GUIButton (btn).
-
+Variables names: _['p' if it's a pointer](type)(variable name).<br>
+Types: bool (b), int (i), GUIContainer (ctr), GUIButton (btn).<br>
 Example: bool *_pbActive;
 
 # Description files #
