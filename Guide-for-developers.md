@@ -11,6 +11,7 @@ The entry game file. Manage controls, display, load and save, init globalvar,
 
 ## src/city.cpp ##
 The main file of the game. It's much of the logic of the game.
+Manages the input handlers (keyboard and mouse) when it's in the game.
 
 ## src/layer ##
 A layer's interface.
